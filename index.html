@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff3f7">
+
+    <title>For Nadhifa | A Birthday Surprise</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-hearts" id="backgroundHearts"></div>
+
+    <!-- MUSIC PLAYER -->
+    <audio id="audioPlayer" loop></audio>
+
+    <!-- ================================= -->
+    <!-- PAGE 1 : MUSIC SELECTION -->
+    <!-- ================================= -->
+
+    <section class="page music-page active" id="musicPage">
+
+        <div class="music-content">
+
+            <div class="small-flower">🌷</div>
+
+            <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+
+            <h1>Before We Begin...</h1>
+
+            <p class="description">
+                Before opening your surprise,
+                choose a song that you would love to hear. ♡
+            </p>
+
+            <div class="music-list">
+
+                <div class="music-card selected" data-song="0">
+
+                    <div class="song-icon">♫</div>
+
+                    <div class="song-info">
+                        <h3>Kita Usahkan Rumah Itu</h3>
+                        <p>Choose your favorite melody</p>
+                    </div>
+
+                    <button class="preview-button" data-preview="0">
+                        ▶
+                    </button>
+
+                </div>
+
+                <div class="music-card" data-song="1">
+
+                    <div class="song-icon">♪</div>
+
+                    <div class="song-info">
+                        <h3>The Cure</h3>
+                        <p>A melody just for you</p>
+                    </div>
+
+                    <button class="preview-button" data-preview="1">
+                        ▶
+                    </button>
+
+                </div>
+
+                <div class="music-card" data-song="2">
+
+                    <div class="song-icon">♡</div>
+
+                    <div class="song-info">
+                        <h3>Berpayung Tuhan</h3>
+                        <p>Let the music play</p>
+                    </div>
+
+                    <button class="preview-button" data-preview="2">
+                        ▶
+                    </button>
+
+                </div>
+            
+            </div>
+
+            <button class="primary-button" id="continueButton">
+                Continue to Surprise
+                <span>♡</span>
+            </button>
+
+            <p class="bottom-note">
+                A special moment made only for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 2 : ENVELOPE -->
+    <!-- ================================= -->
+
+    <section class="page envelope-page" id="envelopePage">
+
+        <div class="envelope-content">
+
+            <p class="eyebrow">SOMETHING SPECIAL IS WAITING</p>
+
+            <h1>I've Got Something<br>for You...</h1>
+
+            <p class="description">
+                A little surprise, made with lots of love.
+            </p>
+
+            <div class="envelope-wrapper" id="envelopeWrapper">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="envelope-letter"></div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-seal">♡</div>
+
+                </div>
+
+                <div class="envelope-shadow"></div>
+
+            </div>
+
+            <button class="primary-button" id="openEnvelopeButton">
+                Open Your Letter ♡
+            </button>
+
+            <p class="bottom-note">
+                Tap the envelope to open it.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 3 : BIRTHDAY LETTER -->
+    <!-- ================================= -->
+
+    <section class="page letter-page" id="letterPage">
+
+        <div class="letter-container">
+
+            <div class="letter-heading">
+
+                <p class="eyebrow">A LETTER WRITTEN FOR YOU</p>
+
+                <h1>Happy Birthday!</h1>
+
+                <h2>Nadhifa Zahra Syaifi</h2>
+
+                <div class="heading-decoration">♡ ✿ ♡</div>
+
+            </div>
+
+            <div class="letter-card">
+
+                <p class="letter-greeting">
+                    Dear Nadhifa,
+                </p>
+
+                <div class="typing-text" id="typingText"></div>
+
+                <p class="letter-signature">
+                    With all my love, ♡
+                </p>
+
+            </div>
+
+
+            <!-- PHOTO GALLERY -->
+
+            <div class="photo-section">
+
+                <p class="eyebrow">OUR LITTLE MEMORIES</p>
+
+                <h2>Beautiful Moments</h2>
+
+                <p class="photo-description">
+                    Some moments are simply too beautiful to forget.
+                </p>
+
+                <div class="photo-grid">
+
+                    <div class="photo-card">
+                        <img src="1.jpeg" alt="Memory 1">
+                        <p>Bua Manyunnn ♡</p>
+                    </div>
+
+                    <div class="photo-card">
+                        <img src="2.jpeg" alt="Memory 2">
+                        <p>Bua Mode Muncakkkk ♡</p>
+                    </div>
+
+                    <div class="photo-card">
+                        <img src="3.jpeg" alt="Memory 3">
+                        <p>Bua keciyyy ♡</p>
+                    </div>
+
+                    <div class="photo-card">
+    <video controls muted playsinline>
+        <source src="4.mp4" type="video/mp4">
+        Browser tidak mendukung video.
+    </video>
+    <p>Bua Jamet ♡</p>
+</div>
+
+                </div>
+
+            </div>
+
+            <button class="primary-button" id="toGiftButton">
+                There's One More Thing...
+                <span>♡</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- PAGE 4 : GIFT -->
+    <!-- ================================= -->
+
+    <section class="page gift-page" id="giftPage">
+
+        <div class="gift-content">
+
+            <p class="eyebrow">YOUR FINAL SURPRISE</p>
+
+            <h1>One Last Gift...</h1>
+
+            <p class="description">
+                Something special is waiting for you.
+            </p>
+
+            <div class="gift-wrapper" id="giftWrapper">
+
+                <div class="gift-box">
+
+                    <div class="gift-lid">
+
+                        <div class="ribbon-horizontal"></div>
+
+                        <div class="ribbon-bow">🎀</div>
+
+                    </div>
+
+                    <div class="gift-body">
+
+                        <div class="ribbon-vertical"></div>
+
+                        <div class="gift-heart">♡</div>
+
+                    </div>
+
+                </div>
+
+                <div class="gift-shadow"></div>
+
+            </div>
+
+            <button class="primary-button" id="openGiftButton">
+                Open Your Gift 🎁
+            </button>
+
+            <div class="final-message" id="finalMessage">
+
+                <div class="final-heart">💗</div>
+
+                <p class="eyebrow">A WISH JUST FOR YOU</p>
+
+                <h2>Happy Birthday,<br>Nadhifa!</h2>
+                <p>
+                    SELAMAT ANDA MENDAPATKAN UANG TUNAI SEBESAR Rp.500.000
+                </p>
+                <p>
+                    May your days be filled with endless happiness,
+                    beautiful memories, and wonderful surprises.
+                </p>
+
+                <p class="final-special">
+                    You deserve all the beautiful things
+                    this world has to offer.
+                </p>
+                <p> 
+                    Aku ga bisa ngasih apa apa bua, cuman ini yang bisa aku kasiiii
+               <p>
+              
+
+                <div class="final-decoration">
+                    ♡ ✿ ♡
+                </div>
+
+                <p class="final-footer">
+                    Made with love, just for you.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MUSIC CONTROL -->
+
+    <button class="music-control" id="musicControl" aria-label="Putar atau jeda musik">
+        ♫
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
