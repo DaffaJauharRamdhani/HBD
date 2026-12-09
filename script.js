@@ -23,11 +23,11 @@ const backgroundHearts = document.getElementById("backgroundHearts");
 const songs = [
     {
         title: "Song Number One",
-        file: "Kita Usahakan Rumah Itu.mp3"
+        file: "Kita Usahakan Rumah itu.mp3"
     },
     {
         title: "Song Number Two",
-        file: "The cure.mp3"
+        file: "The Cure.mp3"
     },
     {
         title: "Song Number Three",
